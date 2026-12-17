@@ -1,6 +1,6 @@
 # Git e GitHub: manual básico de utilização
 
-Material de apoio do **Curso Técnico em Desenvolvimento de Sistemas**, com a professora **Priscila Gonçalves**.
+Material de apoio para cursos, com a professora **Priscila Gonçalves**.
 Reúne, em um só lugar, tudo o que o aluno precisa para versionar um projeto do zero, usando comandos Git e o GitHub, individualmente e em equipe.
 
 ## Índice
