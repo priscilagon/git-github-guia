@@ -1,6 +1,7 @@
 # Git e GitHub: guia completo
 
-> Versão em arquivo único. Curso Técnico em Desenvolvimento de Sistemas, professora Priscila Gonçalves.
+> Versão em arquivo único.
+Professora Priscila Gonçalves.
 
 
 ---
